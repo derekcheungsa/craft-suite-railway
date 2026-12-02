@@ -13,7 +13,7 @@ ARG FILMCRAFT_VERSION=0.20.1
 ARG EFFECTCRAFT_VERSION=0.22.0
 # Additional ArtCraft-launcher apps. All but Craft Anything have the in-page agent API
 # (see the *_URL args below); Craft Anything has no control channel to drive.
-ARG CADCRAFT_VERSION=0.20.1
+ARG CADCRAFT_VERSION=0.21.0
 ARG DECKCRAFT_VERSION=0.18.1
 ARG GRIDCRAFT_VERSION=0.19.1
 ARG SOUNDCRAFT_VERSION=0.21.0
@@ -43,7 +43,7 @@ ARG WORDCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/do
 ARG FIGCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/figcraft-web-0.18.1-v0.18.1/figcraft-web-0.18.1.zip"
 ARG DECKCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/deckcraft-web-0.18.1-v0.18.1/deckcraft-web-0.18.1.zip"
 ARG SOUNDCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/soundcraft-web-0.21.0-v0.21.0/soundcraft-web-0.21.0.zip"
-ARG CADCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/cadcraft-web-0.20.1-v0.20.1/cadcraft-web-0.20.1.zip"
+ARG CADCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/cadcraft-web-0.21.0-v0.21.0/cadcraft-web-0.21.0.zip"
 ARG EFFECTCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/effectcraft-web-0.22.0-v0.22.0/effectcraft-web-0.22.0.zip"
 ARG PHOTOCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/photocraft-web-0.5.0-main4-nobrand-0c72d95/photocraft-web-0.5.0-main4-nobrand.zip"
 ARG PDFCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/pdfcraft-web-0.21.1-v0.21.1/pdfcraft-web-0.21.1.zip"

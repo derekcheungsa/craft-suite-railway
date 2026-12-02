@@ -12,7 +12,7 @@
   {"app": "figcraft", "ref": "v0.18.1", "label": "0.18.1", "mirror": true},
   {"app": "deckcraft", "ref": "v0.18.1", "label": "0.18.1", "mirror": true},
   {"app": "soundcraft", "ref": "v0.21.0", "label": "0.21.0", "mirror": true},
-  {"app": "cadcraft", "ref": "v0.20.1", "label": "0.20.1", "mirror": true},
+  {"app": "cadcraft", "ref": "v0.21.0", "label": "0.21.0", "mirror": true},
   {"app": "photocraft", "ref": "0c72d95425dece90ef9a1cceb49e3315c96e22d5", "label": "0.5.0-main4-nobrand", "patch": true, "patchfile": "docs/photocraft-agent-api.patch"},
   {"app": "pdfcraft", "ref": "v0.21.1", "label": "0.21.1", "mirror": true}
 ]

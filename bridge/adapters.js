@@ -479,7 +479,7 @@
       openExt: /\.(pptx|potx|odp)$/i
     },
     cadcraft: {
-      versions: ["0.17.0-main", "0.20"],
+      versions: ["0.17.0-main", "0.20", "0.21"],
       inspectMethod: "drawing.inspect",
       control: UI_COMMON.concat(["drawing.inspect", "app.open", "app.save", "cmdline.input", "cmdline.key", "cmdline.script",
         "cmdline.state", "control.methods", "ui.elements", "ui.menu.invoke", "ui.menu.list", "ui.pointer", "ui.render"]),
