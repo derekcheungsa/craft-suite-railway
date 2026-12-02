@@ -15,7 +15,7 @@ ARG EFFECTCRAFT_VERSION=0.22.0
 # (see the *_URL args below); Craft Anything has no control channel to drive.
 ARG CADCRAFT_VERSION=0.21.0
 ARG DECKCRAFT_VERSION=0.18.1
-ARG GRIDCRAFT_VERSION=0.19.1
+ARG GRIDCRAFT_VERSION=0.20.0
 ARG SOUNDCRAFT_VERSION=0.21.0
 ARG CRAFT_ANYTHING_VERSION=0.3.0
 ARG DESIGNCRAFT_VERSION=0.17.0-main-agent-fonts-nobrand
@@ -38,7 +38,7 @@ ARG LIGHTCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/d
 ARG VECTORCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/vectorcraft-web-0.24.1-v0.24.1/vectorcraft-web-0.24.1.zip"
 ARG FILMCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/filmcraft-web-0.20.1-v0.20.1/filmcraft-web-0.20.1.zip"
 ARG CRAFT_ANYTHING_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/craft-anything-web-0.3.0-v0.3.0/craft-anything-web-0.3.0.zip"
-ARG GRIDCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/gridcraft-web-0.19.1-v0.19.1/gridcraft-web-0.19.1.zip"
+ARG GRIDCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/gridcraft-web-0.20.0-v0.20.0/gridcraft-web-0.20.0.zip"
 ARG WORDCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/wordcraft-web-0.18.1-v0.18.1/wordcraft-web-0.18.1.zip"
 ARG FIGCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/figcraft-web-0.18.1-v0.18.1/figcraft-web-0.18.1.zip"
 ARG DECKCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/deckcraft-web-0.18.1-v0.18.1/deckcraft-web-0.18.1.zip"

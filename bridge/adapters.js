@@ -428,7 +428,7 @@
   var UI_COMMON = ["ui.inspect", "ui.click", "ui.drag", "ui.move", "ui.key", "ui.text", "ui.screenshot", "ui.set", "ui.resize", "ui.focus"];
   var CRAFT_HOSTED = {
     gridcraft: {
-      versions: ["0.16.0-main", "0.19"],
+      versions: ["0.16.0-main", "0.19", "0.20"],
       control: ["window.list", "engine.journal", "document.inspect", "sheet.read", "cell.get",
         "ui.inspect", "ui.object.select", "ui.click", "ui.drag", "ui.move", "ui.cell.click",
         "ui.cell.drag", "ui.key", "ui.text", "ui.edit.begin", "ui.edit.text", "ui.edit.commit",
