@@ -405,8 +405,8 @@
   };
 
   /* ---------------- craft-web-api apps ----------------
-   * GridCraft, WordCraft, FigCraft, DeckCraft, CADCraft, PdfCraft (official releases) and
-   * DesignCraft, SoundCraft, MaterialCraft, TextureCraft (upstream main plus
+   * GridCraft, WordCraft, FigCraft, DeckCraft, CADCraft, PdfCraft, SoundCraft (official releases) and
+   * DesignCraft, MaterialCraft, TextureCraft (upstream main plus
    * .github/craft-web-patches): craft-web-api installs
    * window.<app> = { request, execute, commands, docInspect, uiInspect,
    * screenshot } over the app's control channel — the same one the desktop
@@ -497,7 +497,9 @@
       readOnly: ["document.inspect", "ui.inspect", "ui.menu.list", "ui.tool.list", "ui.screenshot", "ui.render"]
     },
     soundcraft: {
-      versions: ["0.17.0-main"],
+      // Official releases since 0.21.0 ship window.soundcraft (craft-web-api); 0.17.0-main was our
+      // patched, debranded build (kept so an older save point still connects).
+      versions: ["0.17.0-main", "0.21"],
       inspectMethod: "session.inspect",
       control: UI_COMMON.concat(["session.inspect", "document.inspect", "engine.parity", "ui.menu.invoke", "ui.menu.list", "ui.scroll", "ui.zoom"]),
       readOnly: ["session.inspect", "document.inspect", "engine.parity", "ui.inspect", "ui.menu.list", "ui.screenshot"]

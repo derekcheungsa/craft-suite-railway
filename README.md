@@ -42,7 +42,7 @@ Compared with Derek's original (commit `f1420e8`, October 2026):
 
 - **Ten more apps** (six to 16), plus a "coming soon" card for AniCraft.
 - **Claude control for 15 of the 16.** The newer official releases include their own
-  in-page Claude API; DesignCraft, SoundCraft, MaterialCraft and TextureCraft are built
+  in-page Claude API; DesignCraft, MaterialCraft and TextureCraft are built
   here from upstream source with a small patch that adds one (see "Builds" below).
 - **Official releases** wherever they exist, kept as copies in this repo's GitHub
   Releases so the site doesn't depend on anyone else's downloads staying up.
@@ -61,12 +61,12 @@ App versions are pinned as `ARG`s in the `Dockerfile`, which both Railway and th
 Cloudflare build read.
 
 - **Official releases, unmodified:** LightCraft, VectorCraft, FilmCraft, EffectCraft,
-  CADCraft, DeckCraft, GridCraft, FigCraft, WordCraft, PdfCraft and Craft Anything. They are
+  CADCraft, DeckCraft, GridCraft, FigCraft, WordCraft, PdfCraft, SoundCraft and Craft Anything. They are
   copied from upstream releases into this repo's releases by
   `.github/workflows/build-craft-web.yml` (entries marked `"mirror": true` in
   `.github/craft-web-builds.json`).
-- **Built here, modified, with the ArtCraft name removed:** DesignCraft, SoundCraft,
-  MaterialCraft, TextureCraft and PhotoCraft. Each is built from the ArtCraft team's public
+- **Built here, modified, with the ArtCraft name removed:** DesignCraft, MaterialCraft,
+  TextureCraft and PhotoCraft. Each is built from the ArtCraft team's public
   source at a pinned commit, plus a small patch that adds the in-page Claude API (patches in
   `.github/craft-web-patches/`; PhotoCraft's is `docs/photocraft-agent-api.patch`, first
   written by Derek Cheung), and then `.github/craft-web-patches/debrand.py`, which removes
@@ -163,7 +163,7 @@ The relay's original design is Derek Cheung's: see `PRD.md` and
   Nov 20, 2026; the changes in this fork are by Ted Melnick.
 - **The apps** are by the ArtCraft team (storytold), MIT / Apache-2.0. This is an
   independent community project, not made, sponsored or endorsed by the ArtCraft team.
-  The five builds listed under "Built here" above are modified to add Claude control and
+  The four builds listed under "Built here" above are modified to add Claude control and
   show no ArtCraft name or logo except the credit "Based on <App> by the ArtCraft team".
   The ArtCraft name, wordmark and logos are trademarks of the ArtCraft Team (see
   `docs/brand/LICENSE-brand.txt` in any of their repositories).
