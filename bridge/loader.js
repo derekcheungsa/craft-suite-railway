@@ -453,7 +453,7 @@
    * relays from before that send none, which counts as 1. This file is served by
    * the site, so it always knows the newest relay. Bump RELAY_LATEST with every
    * relay change; raise RELAY_REQUIRED only when an older relay would actually fail. */
-  var RELAY_LATEST = 2, RELAY_REQUIRED = 1;
+  var RELAY_LATEST = 3, RELAY_REQUIRED = 1;
   var relayEl, fabEl;
   function showRelayNotice(v) {
     if (!relayEl) return;

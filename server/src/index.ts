@@ -12,13 +12,15 @@ const PORT = parseInt(process.env.PORT ?? "8080", 10);
 // site, so always current) compares it with the version it expects and tells the
 // user when their relay needs updating (bridge/loader.js, RELAY_LATEST / RELAY_REQUIRED).
 // Bump it whenever this server changes; relays before it existed send none (= 1).
-const RELAY_VERSION = 2;
+const RELAY_VERSION = 3;
 
 const MCP_TOKEN = process.env.MCP_TOKEN ?? "";
 const BRIDGE_TOKEN = process.env.BRIDGE_TOKEN ?? "";
 const ALLOWED_ORIGINS = (process.env.ALLOWED_ORIGINS ?? "*")
   .split(",").map((s) => s.trim().toLowerCase()).filter(Boolean);
 const CALL_TIMEOUT_MS = parseInt(process.env.CALL_TIMEOUT_MS ?? "20000", 10);
+// Most browser tabs the relay will connect at once (env MAX_TABS, default 20).
+const MAX_TABS = Math.max(1, parseInt(process.env.MAX_TABS ?? "20", 10) || 20);
 const DENYLIST_EXTRA = process.env.DENYLIST ?? "";
 
 if (!MCP_TOKEN || MCP_TOKEN.length < 32) {
@@ -56,7 +58,7 @@ function rateLimit(key: string, perSecond = 10, burst = 10): boolean {
 }
 
 // ---------- registry ----------
-const registry = new TabRegistry(5, CALL_TIMEOUT_MS);
+const registry = new TabRegistry(MAX_TABS, CALL_TIMEOUT_MS);
 const denylist = new Denylist(DENYLIST_EXTRA);
 
 // ---------- HTTP app ----------
