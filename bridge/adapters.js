@@ -464,7 +464,7 @@
       openExt: /\.pdf$/i
     },
     figcraft: {
-      versions: ["0.15.0-main", "0.18"],
+      versions: ["0.15.0-main", "0.18", "0.19"],
       // FigCraft installs window.figcraft only with ?control in the page URL (opt-in).
       urlFlag: "control",
       control: UI_COMMON.concat(["document.inspect", "doc.list", "ui.input", "ui.pointer", "ui.menu.invoke", "ui.render", "command.batch"]),
