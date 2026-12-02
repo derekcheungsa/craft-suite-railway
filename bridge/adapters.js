@@ -438,7 +438,7 @@
       openExt: /\.(xlsx|xlsm|xlsb|ods|csv|tsv)$/i
     },
     wordcraft: {
-      versions: ["0.15.1-main", "0.18"],
+      versions: ["0.15.1-main", "0.18", "0.19"],
       control: ["document.inspect", "ui.inspect", "ui.click", "ui.clickText", "ui.move", "ui.drag",
         "ui.press", "ui.release", "ui.wheel", "ui.key", "ui.text", "ui.screenshot", "ui.render",
         "ui.parity", "ui.resize", "ui.focus"],

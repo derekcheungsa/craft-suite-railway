@@ -22,7 +22,7 @@ ARG DESIGNCRAFT_VERSION=0.17.0-main-agent-fonts-nobrand
 ARG FIGCRAFT_VERSION=0.18.1
 ARG MATERIALCRAFT_VERSION=0.1.3-main-agent-fonts-nobrand
 ARG TEXTURECRAFT_VERSION=0.3.1-main-agent-fonts-nobrand
-ARG WORDCRAFT_VERSION=0.18.1
+ARG WORDCRAFT_VERSION=0.19.1
 # The PhotoCraft web build that ships the in-page agent API (window.photocraft) is built here
 # from the ArtCraft team's public source (commit 0c72d95) plus docs/photocraft-agent-api.patch,
 # with the ArtCraft name removed from the interface (a "patchfile" entry in
@@ -39,7 +39,7 @@ ARG VECTORCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/
 ARG FILMCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/filmcraft-web-0.20.1-v0.20.1/filmcraft-web-0.20.1.zip"
 ARG CRAFT_ANYTHING_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/craft-anything-web-0.3.0-v0.3.0/craft-anything-web-0.3.0.zip"
 ARG GRIDCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/gridcraft-web-0.20.0-v0.20.0/gridcraft-web-0.20.0.zip"
-ARG WORDCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/wordcraft-web-0.18.1-v0.18.1/wordcraft-web-0.18.1.zip"
+ARG WORDCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/wordcraft-web-0.19.1-v0.19.1/wordcraft-web-0.19.1.zip"
 ARG FIGCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/figcraft-web-0.18.1-v0.18.1/figcraft-web-0.18.1.zip"
 ARG DECKCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/deckcraft-web-0.18.1-v0.18.1/deckcraft-web-0.18.1.zip"
 ARG SOUNDCRAFT_URL="https://github.com/tedmelnick/craft-suite-railway/releases/download/soundcraft-web-0.21.0-v0.21.0/soundcraft-web-0.21.0.zip"
