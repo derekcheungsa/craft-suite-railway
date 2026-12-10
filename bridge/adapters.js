@@ -128,7 +128,7 @@
   adapters.effectcraft = {
     app: "effectcraft",
     // 0.22 fixes the Chrome-on-Windows load hang in 0.6 (storytold/effectcraft#1590).
-    versions: ["0.6", "0.22"],
+    versions: ["0.6", "0.22", "0.26"],
     detect: function () { return typeof window.effectcraft === "object" && typeof window.effectcraft.execute === "function"; },
     readOnlyCommands: [],
     notReady: function () {
@@ -192,7 +192,7 @@
    * relay timeout. */
   adapters.filmcraft = {
     app: "filmcraft",
-    versions: ["0.4", "0.17", "0.20"],
+    versions: ["0.4", "0.17", "0.20", "0.21"],
     detect: function () { return typeof window.filmcraft === "object" && typeof window.filmcraft.execute === "function"; },
     readOnlyCommands: [],
     notReady: function () {
@@ -451,7 +451,7 @@
       openCommands: /^file\.(new|open|newFromTemplate)$/
     },
     pdfcraft: {
-      versions: ["0.21"],
+      versions: ["0.21", "0.23"],
       // PdfCraft installs window.pdfcraft only with ?control in the page URL (opt-in).
       // Its control channel is the desktop app's UI channel (ui.*); registry commands
       // (file.save, form.import_data, page.rotate_cw, ...) go through execute() = ui.command.
